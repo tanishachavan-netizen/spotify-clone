@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300">
+  <defs>
+    <linearGradient id="g24" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#e65c00"/>
+      <stop offset="100%" stop-color="#f9d423"/>
+    </linearGradient>
+  </defs>
+  <rect width="300" height="300" fill="url(#g24)"/>
+  <circle cx="150" cy="110" r="50" fill="rgba(255,255,255,0.2)"/>
+  <path d="M100,180 Q125,160 150,180 Q175,200 200,180" fill="none" stroke="rgba(255,255,255,0.3)" stroke-width="4" stroke-linecap="round"/>
+  <text x="150" y="250" text-anchor="middle" fill="white" font-family="system-ui, sans-serif" font-size="18" font-weight="600">GOLDEN AGE</text>
+  <text x="150" y="275" text-anchor="middle" fill="rgba(255,255,255,0.7)" font-family="system-ui, sans-serif" font-size="12">Classic Hits</text>
+</svg>

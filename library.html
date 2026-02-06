@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Spoofy - Your Library</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <div class="layout">
+    
+    <!-- ========================================
+         GLOBAL HEADER (Spotify-style)
+         ======================================== -->
+    <header class="global-header">
+      <div class="global-header-left">
+        <a href="index.html" class="global-logo">
+          <img src="assets/icons/music-note.svg" alt="Spoofy" style="width:32px;height:32px;filter:invert(48%) sepia(79%) saturate(531%) hue-rotate(93deg) brightness(95%) contrast(92%);">
+        </a>
+        <a href="index.html" class="global-home-btn" aria-label="Home">
+          <img src="assets/icons/home.svg" alt="" class="icon">
+        </a>
+      </div>
+      
+      <div class="global-search">
+        <img src="assets/icons/search.svg" alt="" class="global-search-icon">
+        <input type="text" class="global-search-input" placeholder="What do you want to play?">
+        <a href="search.html" class="global-search-browse">
+          <img src="assets/icons/library.svg" alt="Browse" class="icon">
+        </a>
+      </div>
+      
+      <div class="global-header-right">
+        <a href="404.html" class="global-header-link">Premium</a>
+        <a href="404.html" class="global-header-link">Support</a>
+        <a href="404.html" class="global-header-link">Download</a>
+        <span class="global-header-divider"></span>
+        <a href="404.html" class="global-header-btn global-header-btn-ghost">
+          <img src="assets/icons/download.svg" alt="" class="icon" style="width:16px;height:16px;margin-right:4px;">
+          Install App
+        </a>
+        <a href="signup.html" class="global-header-btn global-header-btn-ghost">Sign up</a>
+        <a href="login.html" class="global-header-btn global-header-btn-white">Log in</a>
+      </div>
+    </header>
+    
+    <!-- ========================================
+         SIDEBAR (Your Library)
+         ======================================== -->
+    <aside class="sidebar">
+      <div class="sidebar-library">
+        <div class="sidebar-library-header">
+          <a href="library.html" class="sidebar-library-title">
+            <img src="assets/icons/library.svg" alt="" class="icon">
+            <span>Your Library</span>
+          </a>
+          <a href="playlist.html" class="sidebar-library-add" aria-label="Create playlist">
+            <img src="assets/icons/plus.svg" alt="" class="icon">
+          </a>
+        </div>
+        
+        <div class="sidebar-cta">
+          <div class="sidebar-cta-title">Create your first playlist</div>
+          <div class="sidebar-cta-text">It's easy, we'll help you</div>
+          <a href="playlist.html" class="sidebar-cta-btn">Create playlist</a>
+        </div>
+        
+        <div class="sidebar-cta">
+          <div class="sidebar-cta-title">Let's find some podcasts to follow</div>
+          <div class="sidebar-cta-text">We'll keep you updated on new episodes</div>
+          <a href="search.html" class="sidebar-cta-btn">Browse podcasts</a>
+        </div>
+        
+        <div class="sidebar-bottom">
+          <div class="sidebar-bottom-links">
+            <a href="404.html" class="sidebar-bottom-link">Legal</a>
+            <a href="404.html" class="sidebar-bottom-link">Safety & Privacy Center</a>
+            <a href="404.html" class="sidebar-bottom-link">Privacy Policy</a>
+            <a href="404.html" class="sidebar-bottom-link">Cookies</a>
+            <a href="404.html" class="sidebar-bottom-link">About Ads</a>
+            <a href="404.html" class="sidebar-bottom-link">Accessibility</a>
+          </div>
+          <a href="settings.html" class="sidebar-language">
+            <img src="assets/icons/globe.svg" alt="" class="icon" onerror="this.style.display='none'">
+            English
+          </a>
+        </div>
+      </div>
+    </aside>
+    
+    <!-- ========================================
+         MAIN CONTENT
+         ======================================== -->
+    <main class="main-content">
+      <!-- Scrollable Content -->
+      <div class="content">
+        <!-- Tabs -->
+        <div class="tabs">
+          <a href="library.html" class="tab active">Playlists</a>
+          <a href="library.html" class="tab">Artists</a>
+          <a href="library.html" class="tab">Albums</a>
+          <a href="library.html" class="tab">Podcasts</a>
+        </div>
+        
+        <!-- Library List -->
+        <div class="library-list">
+          <!-- Liked Songs -->
+          <a href="liked.html" class="library-row">
+            <div class="library-cover" style="background: linear-gradient(135deg, #450af5 0%, #8e8ee5 100%); display: flex; align-items: center; justify-content: center;">
+              <img src="assets/icons/heart-filled.svg" alt="" style="width: 20px; height: 20px; filter: invert(1);">
+            </div>
+            <div class="library-info">
+              <div class="library-title">Liked Songs</div>
+              <div class="library-subtitle">Playlist • 234 songs</div>
+            </div>
+            <div class="library-type"></div>
+            <div class="library-date"></div>
+          </a>
+          
+          <!-- Playlists -->
+          <a href="playlist.html" class="library-row">
+            <div class="library-cover"><img src="assets/images/covers/cover-01.svg" alt="" class="library-cover-img"></div>
+            <div class="library-info">
+              <div class="library-title">Chill Vibes</div>
+              <div class="library-subtitle">Playlist • 48 songs</div>
+            </div>
+            <div class="library-type">Playlist</div>
+            <div class="library-date">Jan 15, 2026</div>
+          </a>
+          
+          <a href="playlist.html" class="library-row">
+            <div class="library-cover"><img src="assets/images/covers/cover-04.svg" alt="" class="library-cover-img"></div>
+            <div class="library-info">
+              <div class="library-title">Workout Mix</div>
+              <div class="library-subtitle">Playlist • 62 songs</div>
+            </div>
+            <div class="library-type">Playlist</div>
+            <div class="library-date">Jan 12, 2026</div>
+          </a>
+          
+          <a href="playlist.html" class="library-row">
+            <div class="library-cover"><img src="assets/images/covers/cover-09.svg" alt="" class="library-cover-img"></div>
+            <div class="library-info">
+              <div class="library-title">Late Night Coding</div>
+              <div class="library-subtitle">Playlist • 95 songs</div>
+            </div>
+            <div class="library-type">Playlist</div>
+            <div class="library-date">Jan 10, 2026</div>
+          </a>
+          
+          <a href="playlist.html" class="library-row">
+            <div class="library-cover"><img src="assets/images/covers/cover-07.svg" alt="" class="library-cover-img"></div>
+            <div class="library-info">
+              <div class="library-title">Road Trip Anthems</div>
+              <div class="library-subtitle">Playlist • 78 songs</div>
+            </div>
+            <div class="library-type">Playlist</div>
+            <div class="library-date">Jan 5, 2026</div>
+          </a>
+          
+          <!-- Artists -->
+          <a href="artist.html" class="library-row">
+            <div class="library-cover library-cover-artist"><img src="assets/images/covers/cover-03.svg" alt="" class="library-cover-img"></div>
+            <div class="library-info">
+              <div class="library-title">Aurora Beats</div>
+              <div class="library-subtitle">Artist</div>
+            </div>
+            <div class="library-type">Artist</div>
+            <div class="library-date">Dec 28, 2025</div>
+          </a>
+          
+          <a href="artist.html" class="library-row">
+            <div class="library-cover library-cover-artist"><img src="assets/images/covers/cover-10.svg" alt="" class="library-cover-img"></div>
+            <div class="library-info">
+              <div class="library-title">Neon Pulse</div>
+              <div class="library-subtitle">Artist</div>
+            </div>
+            <div class="library-type">Artist</div>
+            <div class="library-date">Dec 20, 2025</div>
+          </a>
+          
+          <a href="artist.html" class="library-row">
+            <div class="library-cover library-cover-artist"><img src="assets/images/covers/cover-17.svg" alt="" class="library-cover-img"></div>
+            <div class="library-info">
+              <div class="library-title">Luna Eclipse</div>
+              <div class="library-subtitle">Artist</div>
+            </div>
+            <div class="library-type">Artist</div>
+            <div class="library-date">Dec 15, 2025</div>
+          </a>
+          
+          <!-- Albums -->
+          <a href="album.html" class="library-row">
+            <div class="library-cover"><img src="assets/images/covers/cover-07.svg" alt="" class="library-cover-img"></div>
+            <div class="library-info">
+              <div class="library-title">Midnight Dreams</div>
+              <div class="library-subtitle">Album • Luna Eclipse</div>
+            </div>
+            <div class="library-type">Album</div>
+            <div class="library-date">Dec 10, 2025</div>
+          </a>
+          
+          <a href="album.html" class="library-row">
+            <div class="library-cover"><img src="assets/images/covers/cover-02.svg" alt="" class="library-cover-img"></div>
+            <div class="library-info">
+              <div class="library-title">Electric Dreams</div>
+              <div class="library-subtitle">Album • The Synthwave Collective</div>
+            </div>
+            <div class="library-type">Album</div>
+            <div class="library-date">Dec 5, 2025</div>
+          </a>
+          
+          <a href="album.html" class="library-row">
+            <div class="library-cover"><img src="assets/images/covers/cover-13.svg" alt="" class="library-cover-img"></div>
+            <div class="library-info">
+              <div class="library-title">Velocity</div>
+              <div class="library-subtitle">Album • Neon Pulse</div>
+            </div>
+            <div class="library-type">Album</div>
+            <div class="library-date">Nov 28, 2025</div>
+          </a>
+          
+          <a href="album.html" class="library-row">
+            <div class="library-cover"><img src="assets/images/covers/cover-05.svg" alt="" class="library-cover-img"></div>
+            <div class="library-info">
+              <div class="library-title">Ocean Waves</div>
+              <div class="library-subtitle">Album • Coastal Sounds</div>
+            </div>
+            <div class="library-type">Album</div>
+            <div class="library-date">Nov 20, 2025</div>
+          </a>
+          
+          <!-- Playlists continued -->
+          <a href="playlist.html" class="library-row">
+            <div class="library-cover"><img src="assets/images/covers/cover-06.svg" alt="" class="library-cover-img"></div>
+            <div class="library-info">
+              <div class="library-title">Jazz Essentials</div>
+              <div class="library-subtitle">Playlist • 42 songs</div>
+            </div>
+            <div class="library-type">Playlist</div>
+            <div class="library-date">Nov 15, 2025</div>
+          </a>
+          
+          <a href="playlist.html" class="library-row">
+            <div class="library-cover"><img src="assets/images/covers/cover-08.svg" alt="" class="library-cover-img"></div>
+            <div class="library-info">
+              <div class="library-title">Focus Flow</div>
+              <div class="library-subtitle">Playlist • 120 songs</div>
+            </div>
+            <div class="library-type">Playlist</div>
+            <div class="library-date">Nov 10, 2025</div>
+          </a>
+          
+          <a href="playlist.html" class="library-row">
+            <div class="library-cover"><img src="assets/images/covers/cover-11.svg" alt="" class="library-cover-img"></div>
+            <div class="library-info">
+              <div class="library-title">Indie Discoveries</div>
+              <div class="library-subtitle">Playlist • 88 songs</div>
+            </div>
+            <div class="library-type">Playlist</div>
+            <div class="library-date">Nov 5, 2025</div>
+          </a>
+          
+          <a href="playlist.html" class="library-row">
+            <div class="library-cover"><img src="assets/images/covers/cover-20.svg" alt="" class="library-cover-img"></div>
+            <div class="library-info">
+              <div class="library-title">Party Starters</div>
+              <div class="library-subtitle">Playlist • 55 songs</div>
+            </div>
+            <div class="library-type">Playlist</div>
+            <div class="library-date">Oct 28, 2025</div>
+          </a>
+        </div>
+      </div>
+    </main>
+    
+    <!-- ========================================
+         PLAYER BAR
+         ======================================== -->
+    <footer class="player">
+      <!-- Left - Now Playing -->
+      <div class="player-left">
+        <a href="now-playing.html" class="player-cover-link" aria-label="Open now playing view"><img src="assets/images/covers/cover-07.svg" alt="Album cover" class="player-cover-img"></a>
+        <div class="player-track-info">
+          <div class="player-track-title">
+            <a href="album.html">Midnight Dreams</a>
+          </div>
+          <div class="player-track-artist">
+            <a href="artist.html">Luna Eclipse</a>
+          </div>
+        </div>
+        <button class="player-like-btn liked">
+          <img src="assets/icons/heart-filled.svg" alt="Unlike" class="icon">
+        </button>
+      </div>
+      
+      <!-- Center - Controls -->
+      <div class="player-center">
+        <div class="player-controls">
+          <button class="player-control-btn" aria-label="Shuffle">
+            <img src="assets/icons/shuffle.svg" alt="Shuffle" class="icon">
+          </button>
+          <button class="player-control-btn" aria-label="Previous">
+            <img src="assets/icons/prev.svg" alt="Previous" class="icon">
+          </button>
+          <a href="now-playing.html" class="player-play-btn" aria-label="Play">
+            <img src="assets/icons/play.svg" alt="Play" class="icon">
+          </a>
+          <button class="player-control-btn" aria-label="Next">
+            <img src="assets/icons/next.svg" alt="Next" class="icon">
+          </button>
+          <button class="player-control-btn active" aria-label="Repeat">
+            <img src="assets/icons/repeat.svg" alt="Repeat" class="icon">
+          </button>
+        </div>
+        <div class="player-progress">
+          <span class="player-time">1:23</span>
+          <div class="player-progress-bar">
+            <div class="player-progress-fill"></div>
+          </div>
+          <span class="player-time">3:45</span>
+        </div>
+      </div>
+      
+      <!-- Right - Volume & Extras -->
+      <div class="player-right">
+        <a href="now-playing.html" class="player-extra-btn" aria-label="Lyrics">
+          <img src="assets/icons/mic.svg" alt="Lyrics" class="icon">
+        </a>
+        <a href="queue.html" class="player-extra-btn" aria-label="View queue">
+          <img src="assets/icons/queue.svg" alt="Queue" class="icon">
+        </a>
+        <button class="player-extra-btn">
+          <img src="assets/icons/devices.svg" alt="Devices" class="icon">
+        </button>
+        <div class="player-volume">
+          <button class="player-extra-btn">
+            <img src="assets/icons/volume.svg" alt="Volume" class="icon">
+          </button>
+          <div class="player-volume-slider">
+            <div class="player-volume-fill"></div>
+          </div>
+        </div>
+      </div>
+    </footer>
+    
+    <!-- MOBILE BOTTOM NAVIGATION -->
+    <nav class="mobile-nav" aria-label="Mobile navigation">
+      <div class="mobile-nav-inner">
+        <a href="index.html" class="mobile-nav-item" aria-label="Home">
+          <img src="assets/icons/home.svg" alt="" class="icon">
+          <span>Home</span>
+        </a>
+        <a href="search.html" class="mobile-nav-item" aria-label="Search">
+          <img src="assets/icons/search.svg" alt="" class="icon">
+          <span>Search</span>
+        </a>
+        <a href="library.html" class="mobile-nav-item active" aria-label="Your Library">
+          <img src="assets/icons/library.svg" alt="" class="icon">
+          <span>Library</span>
+        </a>
+        <a href="liked.html" class="mobile-nav-item" aria-label="Liked Songs">
+          <img src="assets/icons/heart.svg" alt="" class="icon">
+          <span>Liked</span>
+        </a>
+      </div>
+    </nav>
+  </div>
+</body>
+</html>

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300">
+  <defs>
+    <linearGradient id="g7" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ff9a9e"/>
+      <stop offset="100%" stop-color="#fecfef"/>
+    </linearGradient>
+  </defs>
+  <rect width="300" height="300" fill="url(#g7)"/>
+  <path d="M150,80 L180,140 L250,140 L195,180 L215,250 L150,210 L85,250 L105,180 L50,140 L120,140 Z" fill="rgba(255,255,255,0.25)"/>
+  <text x="150" y="240" text-anchor="middle" fill="#333" font-family="system-ui, sans-serif" font-size="18" font-weight="600">DREAM STATE</text>
+  <text x="150" y="265" text-anchor="middle" fill="rgba(0,0,0,0.5)" font-family="system-ui, sans-serif" font-size="12">Velvet Dreams</text>
+</svg>

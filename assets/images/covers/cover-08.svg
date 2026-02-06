@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300">
+  <defs>
+    <linearGradient id="g8" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#11998e"/>
+      <stop offset="100%" stop-color="#38ef7d"/>
+    </linearGradient>
+  </defs>
+  <rect width="300" height="300" fill="url(#g8)"/>
+  <rect x="80" y="70" width="140" height="100" rx="15" fill="rgba(255,255,255,0.15)"/>
+  <line x1="100" y1="100" x2="200" y2="100" stroke="rgba(255,255,255,0.3)" stroke-width="4"/>
+  <line x1="100" y1="120" x2="180" y2="120" stroke="rgba(255,255,255,0.25)" stroke-width="4"/>
+  <line x1="100" y1="140" x2="160" y2="140" stroke="rgba(255,255,255,0.2)" stroke-width="4"/>
+  <text x="150" y="240" text-anchor="middle" fill="white" font-family="system-ui, sans-serif" font-size="18" font-weight="600">FOCUS FLOW</text>
+  <text x="150" y="265" text-anchor="middle" fill="rgba(255,255,255,0.7)" font-family="system-ui, sans-serif" font-size="12">Study Sessions</text>
+</svg>

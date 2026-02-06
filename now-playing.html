@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Spoofy - Now Playing</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <div class="layout">
+    
+    <!-- ========================================
+         GLOBAL HEADER (Spotify-style)
+         ======================================== -->
+    <header class="global-header">
+      <div class="global-header-left">
+        <a href="index.html" class="global-logo">
+          <img src="assets/icons/music-note.svg" alt="Spoofy" style="width:32px;height:32px;filter:invert(48%) sepia(79%) saturate(531%) hue-rotate(93deg) brightness(95%) contrast(92%);">
+        </a>
+        <a href="index.html" class="global-home-btn" aria-label="Home">
+          <img src="assets/icons/home.svg" alt="" class="icon">
+        </a>
+      </div>
+      
+      <div class="global-search">
+        <img src="assets/icons/search.svg" alt="" class="global-search-icon">
+        <input type="text" class="global-search-input" placeholder="What do you want to play?">
+        <a href="search.html" class="global-search-browse">
+          <img src="assets/icons/library.svg" alt="Browse" class="icon">
+        </a>
+      </div>
+      
+      <div class="global-header-right">
+        <a href="404.html" class="global-header-link">Premium</a>
+        <a href="404.html" class="global-header-link">Support</a>
+        <a href="404.html" class="global-header-link">Download</a>
+        <span class="global-header-divider"></span>
+        <a href="404.html" class="global-header-btn global-header-btn-ghost">
+          <img src="assets/icons/download.svg" alt="" class="icon" style="width:16px;height:16px;margin-right:4px;">
+          Install App
+        </a>
+        <a href="signup.html" class="global-header-btn global-header-btn-ghost">Sign up</a>
+        <a href="login.html" class="global-header-btn global-header-btn-white">Log in</a>
+      </div>
+    </header>
+    
+    <!-- ========================================
+         SIDEBAR (Your Library)
+         ======================================== -->
+    <aside class="sidebar">
+      <div class="sidebar-library">
+        <div class="sidebar-library-header">
+          <a href="library.html" class="sidebar-library-title">
+            <img src="assets/icons/library.svg" alt="" class="icon">
+            <span>Your Library</span>
+          </a>
+          <a href="playlist.html" class="sidebar-library-add" aria-label="Create playlist">
+            <img src="assets/icons/plus.svg" alt="" class="icon">
+          </a>
+        </div>
+        
+        <div class="sidebar-cta">
+          <div class="sidebar-cta-title">Create your first playlist</div>
+          <div class="sidebar-cta-text">It's easy, we'll help you</div>
+          <a href="playlist.html" class="sidebar-cta-btn">Create playlist</a>
+        </div>
+        
+        <div class="sidebar-cta">
+          <div class="sidebar-cta-title">Let's find some podcasts to follow</div>
+          <div class="sidebar-cta-text">We'll keep you updated on new episodes</div>
+          <a href="search.html" class="sidebar-cta-btn">Browse podcasts</a>
+        </div>
+        
+        <div class="sidebar-bottom">
+          <div class="sidebar-bottom-links">
+            <a href="404.html" class="sidebar-bottom-link">Legal</a>
+            <a href="404.html" class="sidebar-bottom-link">Safety & Privacy Center</a>
+            <a href="404.html" class="sidebar-bottom-link">Privacy Policy</a>
+            <a href="404.html" class="sidebar-bottom-link">Cookies</a>
+            <a href="404.html" class="sidebar-bottom-link">About Ads</a>
+            <a href="404.html" class="sidebar-bottom-link">Accessibility</a>
+          </div>
+          <a href="settings.html" class="sidebar-language">
+            <img src="assets/icons/globe.svg" alt="" class="icon" onerror="this.style.display='none'">
+            English
+          </a>
+        </div>
+      </div>
+    </aside>
+    
+    <!-- ========================================
+         MAIN CONTENT
+         ======================================== -->
+    <main class="main-content">
+      <div class="content now-playing-content">
+        <!-- Now Playing Header -->
+        <header class="now-playing-header">
+      <a href="index.html" class="now-playing-back" aria-label="Go back">
+        <img src="assets/icons/back.svg" alt="" class="icon">
+        <span>Now Playing</span>
+      </a>
+      <div class="now-playing-source">
+        <span class="text-muted">Playing from playlist</span>
+        <a href="playlist.html" class="now-playing-source-name">Chill Vibes</a>
+      </div>
+      <button class="now-playing-more" aria-label="More options">
+        <img src="assets/icons/more.svg" alt="" class="icon">
+      </button>
+    </header>
+    
+    <!-- Main Content -->
+    <main class="now-playing-main">
+      <!-- Left: Album Art -->
+      <div class="now-playing-artwork">
+        <img src="assets/images/covers/cover-01.svg" alt="Midnight Run album cover" class="now-playing-cover">
+      </div>
+      
+      <!-- Right: Track Info & Lyrics -->
+      <div class="now-playing-info">
+        <div class="now-playing-track">
+          <h1 class="now-playing-title">Midnight Run</h1>
+          <p class="now-playing-artist">
+            <a href="artist.html">Luna Eclipse</a>
+          </p>
+          <p class="now-playing-album">
+            <a href="album.html">Midnight Dreams</a> • 2026
+          </p>
+        </div>
+        
+        <!-- Action Buttons -->
+        <div class="now-playing-actions">
+          <button class="now-playing-action-btn liked" aria-label="Remove from Liked Songs">
+            <img src="assets/icons/heart-filled.svg" alt="" class="icon">
+            <span>Liked</span>
+          </button>
+          <a href="artist.html" class="now-playing-action-btn">
+            <img src="assets/icons/artist.svg" alt="" class="icon">
+            <span>Go to Artist</span>
+          </a>
+          <a href="album.html" class="now-playing-action-btn">
+            <img src="assets/icons/album.svg" alt="" class="icon">
+            <span>Go to Album</span>
+          </a>
+          <a href="queue.html" class="now-playing-action-btn">
+            <img src="assets/icons/queue.svg" alt="" class="icon">
+            <span>Queue</span>
+          </a>
+        </div>
+        
+        <!-- Lyrics Preview -->
+        <div class="now-playing-lyrics">
+          <div class="lyrics-header">
+            <img src="assets/icons/mic.svg" alt="" class="icon">
+            <span>Lyrics</span>
+          </div>
+          <div class="lyrics-content">
+            <p class="lyrics-line faded">Running through the city lights</p>
+            <p class="lyrics-line active">Chasing shadows in the night</p>
+            <p class="lyrics-line">Every heartbeat feels so right</p>
+            <p class="lyrics-line faded">Under stars that shine so bright</p>
+            <p class="lyrics-line faded">Lost in rhythms, lost in time</p>
+            <p class="lyrics-line faded">Every moment feels sublime</p>
+          </div>
+          <div class="lyrics-footer">
+            <span class="text-muted">Lyrics provided for preview</span>
+          </div>
+        </div>
+      </div>
+    </main>
+    
+    <!-- Player Controls -->
+    <footer class="now-playing-controls">
+      <!-- Progress Bar -->
+      <div class="now-playing-progress">
+        <span class="now-playing-time">1:23</span>
+        <div class="now-playing-progress-bar">
+          <div class="now-playing-progress-fill" style="width: 35%;"></div>
+          <div class="now-playing-progress-handle"></div>
+        </div>
+        <span class="now-playing-time">3:45</span>
+      </div>
+      
+      <!-- Control Buttons -->
+      <div class="now-playing-buttons">
+        <button class="np-control-btn" aria-label="Shuffle">
+          <img src="assets/icons/shuffle.svg" alt="" class="icon">
+        </button>
+        <button class="np-control-btn" aria-label="Previous track">
+          <img src="assets/icons/prev.svg" alt="" class="icon">
+        </button>
+        <button class="np-play-btn" aria-label="Play">
+          <img src="assets/icons/play.svg" alt="" class="icon">
+        </button>
+        <button class="np-control-btn" aria-label="Next track">
+          <img src="assets/icons/next.svg" alt="" class="icon">
+        </button>
+        <button class="np-control-btn active" aria-label="Repeat">
+          <img src="assets/icons/repeat.svg" alt="" class="icon">
+        </button>
+      </div>
+      
+      <!-- Volume -->
+      <div class="now-playing-volume">
+        <button class="np-control-btn" aria-label="Volume">
+          <img src="assets/icons/volume.svg" alt="" class="icon">
+        </button>
+        <div class="now-playing-volume-bar">
+          <div class="now-playing-volume-fill"></div>
+        </div>
+        <button class="np-control-btn" aria-label="Connect to device">
+          <img src="assets/icons/devices.svg" alt="" class="icon">
+        </button>
+      </div>
+    </footer>
+      </div>
+    </main>
+    
+  </div>
+</body>
+</html>

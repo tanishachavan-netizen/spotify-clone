@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300">
+  <defs>
+    <linearGradient id="g1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#667eea"/>
+      <stop offset="100%" stop-color="#764ba2"/>
+    </linearGradient>
+  </defs>
+  <rect width="300" height="300" fill="url(#g1)"/>
+  <circle cx="150" cy="120" r="60" fill="rgba(255,255,255,0.15)"/>
+  <circle cx="180" cy="160" r="40" fill="rgba(255,255,255,0.1)"/>
+  <text x="150" y="240" text-anchor="middle" fill="white" font-family="system-ui, sans-serif" font-size="18" font-weight="600">MIDNIGHT RUN</text>
+  <text x="150" y="265" text-anchor="middle" fill="rgba(255,255,255,0.7)" font-family="system-ui, sans-serif" font-size="12">Luna Eclipse</text>
+</svg>

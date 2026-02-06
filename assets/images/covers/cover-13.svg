@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300">
+  <defs>
+    <linearGradient id="g13" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#5433ff"/>
+      <stop offset="50%" stop-color="#20bdff"/>
+      <stop offset="100%" stop-color="#a5fecb"/>
+    </linearGradient>
+  </defs>
+  <rect width="300" height="300" fill="url(#g13)"/>
+  <polygon points="150,50 190,130 280,130 210,180 235,270 150,220 65,270 90,180 20,130 110,130" fill="rgba(255,255,255,0.12)" transform="scale(0.7) translate(65,40)"/>
+  <text x="150" y="240" text-anchor="middle" fill="white" font-family="system-ui, sans-serif" font-size="18" font-weight="600">AURORA</text>
+  <text x="150" y="265" text-anchor="middle" fill="rgba(255,255,255,0.7)" font-family="system-ui, sans-serif" font-size="12">Northern Lights</text>
+</svg>

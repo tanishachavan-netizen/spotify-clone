@@ -1,0 +1,511 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Spoofy - Liked Songs</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <div class="layout">
+    
+    <!-- ========================================
+         GLOBAL HEADER (Spotify-style)
+         ======================================== -->
+    <header class="global-header">
+      <div class="global-header-left">
+        <a href="index.html" class="global-logo">
+          <img src="assets/icons/music-note.svg" alt="Spoofy" style="width:32px;height:32px;filter:invert(48%) sepia(79%) saturate(531%) hue-rotate(93deg) brightness(95%) contrast(92%);">
+        </a>
+        <a href="index.html" class="global-home-btn" aria-label="Home">
+          <img src="assets/icons/home.svg" alt="" class="icon">
+        </a>
+      </div>
+      
+      <div class="global-search">
+        <img src="assets/icons/search.svg" alt="" class="global-search-icon">
+        <input type="text" class="global-search-input" placeholder="What do you want to play?">
+        <a href="search.html" class="global-search-browse">
+          <img src="assets/icons/library.svg" alt="Browse" class="icon">
+        </a>
+      </div>
+      
+      <div class="global-header-right">
+        <a href="404.html" class="global-header-link">Premium</a>
+        <a href="404.html" class="global-header-link">Support</a>
+        <a href="404.html" class="global-header-link">Download</a>
+        <span class="global-header-divider"></span>
+        <a href="404.html" class="global-header-btn global-header-btn-ghost">
+          <img src="assets/icons/download.svg" alt="" class="icon" style="width:16px;height:16px;margin-right:4px;">
+          Install App
+        </a>
+        <a href="signup.html" class="global-header-btn global-header-btn-ghost">Sign up</a>
+        <a href="login.html" class="global-header-btn global-header-btn-white">Log in</a>
+      </div>
+    </header>
+    
+    <!-- ========================================
+         SIDEBAR (Your Library)
+         ======================================== -->
+    <aside class="sidebar">
+      <div class="sidebar-library">
+        <div class="sidebar-library-header">
+          <a href="library.html" class="sidebar-library-title">
+            <img src="assets/icons/library.svg" alt="" class="icon">
+            <span>Your Library</span>
+          </a>
+          <a href="playlist.html" class="sidebar-library-add" aria-label="Create playlist">
+            <img src="assets/icons/plus.svg" alt="" class="icon">
+          </a>
+        </div>
+        
+        <div class="sidebar-cta">
+          <div class="sidebar-cta-title">Create your first playlist</div>
+          <div class="sidebar-cta-text">It's easy, we'll help you</div>
+          <a href="playlist.html" class="sidebar-cta-btn">Create playlist</a>
+        </div>
+        
+        <div class="sidebar-cta">
+          <div class="sidebar-cta-title">Let's find some podcasts to follow</div>
+          <div class="sidebar-cta-text">We'll keep you updated on new episodes</div>
+          <a href="search.html" class="sidebar-cta-btn">Browse podcasts</a>
+        </div>
+        
+        <div class="sidebar-bottom">
+          <div class="sidebar-bottom-links">
+            <a href="404.html" class="sidebar-bottom-link">Legal</a>
+            <a href="404.html" class="sidebar-bottom-link">Safety & Privacy Center</a>
+            <a href="404.html" class="sidebar-bottom-link">Privacy Policy</a>
+            <a href="404.html" class="sidebar-bottom-link">Cookies</a>
+            <a href="404.html" class="sidebar-bottom-link">About Ads</a>
+            <a href="404.html" class="sidebar-bottom-link">Accessibility</a>
+          </div>
+          <a href="settings.html" class="sidebar-language">
+            <img src="assets/icons/globe.svg" alt="" class="icon" onerror="this.style.display='none'">
+            English
+          </a>
+        </div>
+      </div>
+    </aside>
+    
+    <!-- ========================================
+         MAIN CONTENT
+         ======================================== -->
+    <main class="main-content" style="background: linear-gradient(180deg, #5038a0 0%, var(--color-bg-base) 400px);">
+      <!-- Scrollable Content -->
+      <div class="content">
+        <!-- Liked Songs Header -->
+        <div class="page-header">
+          <div class="liked-header-cover">
+            <img src="assets/icons/heart-filled.svg" alt="Liked Songs" class="icon">
+          </div>
+          <div class="page-header-info">
+            <span class="page-header-type">Playlist</span>
+            <h1 class="page-header-title">Liked Songs</h1>
+            <div class="page-header-meta">
+              <span class="page-header-meta-item"><a href="login.html">User</a></span>
+              <span class="page-header-meta-dot"></span>
+              <span class="page-header-meta-item">234 songs</span>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Page Actions -->
+        <div class="page-actions">
+          <button class="btn-play-large">
+            <img src="assets/icons/play.svg" alt="Play" class="icon">
+          </button>
+          <button class="page-action-btn">
+            <img src="assets/icons/download.svg" alt="Download" class="icon">
+          </button>
+          <button class="page-action-btn">
+            <img src="assets/icons/more.svg" alt="More" class="icon">
+          </button>
+        </div>
+        
+        <!-- Track Table -->
+        <div class="track-table">
+          <div class="track-table-header">
+            <span>#</span>
+            <span>Title</span>
+            <span>Album</span>
+            <span>Date added</span>
+            <span class="th-duration">
+              <img src="assets/icons/clock.svg" alt="Duration" class="icon">
+            </span>
+          </div>
+          
+          <!-- Track 1 -->
+          <div class="track-row active">
+            <span class="track-number">1</span>
+            <span class="track-play-icon">
+              <img src="assets/icons/play.svg" alt="Play" class="icon">
+            </span>
+            <div class="track-title">
+              <img src="assets/images/covers/cover-01.svg" alt="" class="track-cover-img">
+              <div class="track-title-info">
+                <div class="track-title-name"><a href="album.html">Midnight Dreams</a></div>
+                <div class="track-title-artist"><a href="artist.html">Luna Eclipse</a></div>
+              </div>
+            </div>
+            <span class="track-album"><a href="album.html">Midnight Dreams</a></span>
+            <span class="track-date">Feb 5, 2026</span>
+            <span class="track-duration">
+              <button class="track-like-btn liked">
+                <img src="assets/icons/heart-filled.svg" alt="Unlike" class="icon">
+              </button>
+              <span>3:45</span>
+            </span>
+          </div>
+          
+          <!-- Track 2 -->
+          <div class="track-row">
+            <span class="track-number">2</span>
+            <span class="track-play-icon">
+              <img src="assets/icons/play.svg" alt="Play" class="icon">
+            </span>
+            <div class="track-title">
+              <img src="assets/images/covers/cover-02.svg" alt="" class="track-cover-img">
+              <div class="track-title-info">
+                <div class="track-title-name"><a href="album.html">Starlight Symphony</a></div>
+                <div class="track-title-artist"><a href="artist.html">Aurora Beats</a></div>
+              </div>
+            </div>
+            <span class="track-album"><a href="album.html">Celestial</a></span>
+            <span class="track-date">Feb 4, 2026</span>
+            <span class="track-duration">
+              <button class="track-like-btn liked">
+                <img src="assets/icons/heart-filled.svg" alt="Unlike" class="icon">
+              </button>
+              <span>4:12</span>
+            </span>
+          </div>
+          
+          <!-- Track 3 -->
+          <div class="track-row">
+            <span class="track-number">3</span>
+            <span class="track-play-icon">
+              <img src="assets/icons/play.svg" alt="Play" class="icon">
+            </span>
+            <div class="track-title">
+              <img src="assets/images/covers/cover-03.svg" alt="" class="track-cover-img">
+              <div class="track-title-info">
+                <div class="track-title-name"><a href="album.html">Electric Pulse</a></div>
+                <div class="track-title-artist"><a href="artist.html">Neon Pulse</a></div>
+              </div>
+            </div>
+            <span class="track-album"><a href="album.html">Velocity</a></span>
+            <span class="track-date">Feb 3, 2026</span>
+            <span class="track-duration">
+              <button class="track-like-btn liked">
+                <img src="assets/icons/heart-filled.svg" alt="Unlike" class="icon">
+              </button>
+              <span>3:28</span>
+            </span>
+          </div>
+          
+          <!-- Track 4 -->
+          <div class="track-row">
+            <span class="track-number">4</span>
+            <span class="track-play-icon">
+              <img src="assets/icons/play.svg" alt="Play" class="icon">
+            </span>
+            <div class="track-title">
+              <img src="assets/images/covers/cover-04.svg" alt="" class="track-cover-img">
+              <div class="track-title-info">
+                <div class="track-title-name"><a href="album.html">Ocean Breeze</a></div>
+                <div class="track-title-artist"><a href="artist.html">Coastal Sounds</a></div>
+              </div>
+            </div>
+            <span class="track-album"><a href="album.html">Ocean Waves</a></span>
+            <span class="track-date">Feb 2, 2026</span>
+            <span class="track-duration">
+              <button class="track-like-btn liked">
+                <img src="assets/icons/heart-filled.svg" alt="Unlike" class="icon">
+              </button>
+              <span>5:03</span>
+            </span>
+          </div>
+          
+          <!-- Track 5 -->
+          <div class="track-row">
+            <span class="track-number">5</span>
+            <span class="track-play-icon">
+              <img src="assets/icons/play.svg" alt="Play" class="icon">
+            </span>
+            <div class="track-title">
+              <img src="assets/images/covers/cover-05.svg" alt="" class="track-cover-img">
+              <div class="track-title-info">
+                <div class="track-title-name"><a href="album.html">Purple Haze</a></div>
+                <div class="track-title-artist"><a href="artist.html">Cosmic Drift</a></div>
+              </div>
+            </div>
+            <span class="track-album"><a href="album.html">Starlight</a></span>
+            <span class="track-date">Feb 1, 2026</span>
+            <span class="track-duration">
+              <button class="track-like-btn liked">
+                <img src="assets/icons/heart-filled.svg" alt="Unlike" class="icon">
+              </button>
+              <span>3:56</span>
+            </span>
+          </div>
+          
+          <!-- Track 6 -->
+          <div class="track-row">
+            <span class="track-number">6</span>
+            <span class="track-play-icon">
+              <img src="assets/icons/play.svg" alt="Play" class="icon">
+            </span>
+            <div class="track-title">
+              <img src="assets/images/covers/cover-06.svg" alt="" class="track-cover-img">
+              <div class="track-title-info">
+                <div class="track-title-name"><a href="album.html">Sunset Glow</a></div>
+                <div class="track-title-artist"><a href="artist.html">Evening Skies</a></div>
+              </div>
+            </div>
+            <span class="track-album"><a href="album.html">Golden Hour</a></span>
+            <span class="track-date">Jan 30, 2026</span>
+            <span class="track-duration">
+              <button class="track-like-btn liked">
+                <img src="assets/icons/heart-filled.svg" alt="Unlike" class="icon">
+              </button>
+              <span>5:18</span>
+            </span>
+          </div>
+          
+          <!-- Track 7 -->
+          <div class="track-row">
+            <span class="track-number">7</span>
+            <span class="track-play-icon">
+              <img src="assets/icons/play.svg" alt="Play" class="icon">
+            </span>
+            <div class="track-title">
+              <img src="assets/images/covers/cover-08.svg" alt="" class="track-cover-img">
+              <div class="track-title-info">
+                <div class="track-title-name"><a href="album.html">Night Sky</a></div>
+                <div class="track-title-artist"><a href="artist.html">Stellar Echo</a></div>
+              </div>
+            </div>
+            <span class="track-album"><a href="album.html">Ethereal</a></span>
+            <span class="track-date">Jan 28, 2026</span>
+            <span class="track-duration">
+              <button class="track-like-btn liked">
+                <img src="assets/icons/heart-filled.svg" alt="Unlike" class="icon">
+              </button>
+              <span>4:27</span>
+            </span>
+          </div>
+          
+          <!-- Track 8 -->
+          <div class="track-row">
+            <span class="track-number">8</span>
+            <span class="track-play-icon">
+              <img src="assets/icons/play.svg" alt="Play" class="icon">
+            </span>
+            <div class="track-title">
+              <img src="assets/images/covers/cover-09.svg" alt="" class="track-cover-img">
+              <div class="track-title-info">
+                <div class="track-title-name"><a href="album.html">Shadows Dance</a></div>
+                <div class="track-title-artist"><a href="artist.html">Luna Eclipse</a></div>
+              </div>
+            </div>
+            <span class="track-album"><a href="album.html">Midnight Dreams</a></span>
+            <span class="track-date">Jan 25, 2026</span>
+            <span class="track-duration">
+              <button class="track-like-btn liked">
+                <img src="assets/icons/heart-filled.svg" alt="Unlike" class="icon">
+              </button>
+              <span>3:58</span>
+            </span>
+          </div>
+          
+          <!-- Track 9 -->
+          <div class="track-row">
+            <span class="track-number">9</span>
+            <span class="track-play-icon">
+              <img src="assets/icons/play.svg" alt="Play" class="icon">
+            </span>
+            <div class="track-title">
+              <img src="assets/images/covers/cover-10.svg" alt="" class="track-cover-img">
+              <div class="track-title-info">
+                <div class="track-title-name"><a href="album.html">Electric Sunrise</a></div>
+                <div class="track-title-artist"><a href="artist.html">Aurora Beats</a></div>
+              </div>
+            </div>
+            <span class="track-album"><a href="album.html">Spectrum</a></span>
+            <span class="track-date">Jan 22, 2026</span>
+            <span class="track-duration">
+              <button class="track-like-btn liked">
+                <img src="assets/icons/heart-filled.svg" alt="Unlike" class="icon">
+              </button>
+              <span>5:08</span>
+            </span>
+          </div>
+          
+          <!-- Track 10 -->
+          <div class="track-row">
+            <span class="track-number">10</span>
+            <span class="track-play-icon">
+              <img src="assets/icons/play.svg" alt="Play" class="icon">
+            </span>
+            <div class="track-title">
+              <img src="assets/images/covers/cover-11.svg" alt="" class="track-cover-img">
+              <div class="track-title-info">
+                <div class="track-title-name"><a href="album.html">Forest Path</a></div>
+                <div class="track-title-artist"><a href="artist.html">Woodland Whispers</a></div>
+              </div>
+            </div>
+            <span class="track-album"><a href="album.html">Nature Walk</a></span>
+            <span class="track-date">Jan 20, 2026</span>
+            <span class="track-duration">
+              <button class="track-like-btn liked">
+                <img src="assets/icons/heart-filled.svg" alt="Unlike" class="icon">
+              </button>
+              <span>4:34</span>
+            </span>
+          </div>
+          
+          <!-- Track 11 -->
+          <div class="track-row">
+            <span class="track-number">11</span>
+            <span class="track-play-icon">
+              <img src="assets/icons/play.svg" alt="Play" class="icon">
+            </span>
+            <div class="track-title">
+              <img src="assets/images/covers/cover-12.svg" alt="" class="track-cover-img">
+              <div class="track-title-info">
+                <div class="track-title-name"><a href="album.html">Eclipse</a></div>
+                <div class="track-title-artist"><a href="artist.html">Luna Eclipse</a></div>
+              </div>
+            </div>
+            <span class="track-album"><a href="album.html">Midnight Dreams</a></span>
+            <span class="track-date">Jan 18, 2026</span>
+            <span class="track-duration">
+              <button class="track-like-btn liked">
+                <img src="assets/icons/heart-filled.svg" alt="Unlike" class="icon">
+              </button>
+              <span>3:34</span>
+            </span>
+          </div>
+          
+          <!-- Track 12 -->
+          <div class="track-row">
+            <span class="track-number">12</span>
+            <span class="track-play-icon">
+              <img src="assets/icons/play.svg" alt="Play" class="icon">
+            </span>
+            <div class="track-title">
+              <img src="assets/images/covers/cover-01.svg" alt="" class="track-cover-img">
+              <div class="track-title-info">
+                <div class="track-title-name"><a href="album.html">Dark Matter</a></div>
+                <div class="track-title-artist"><a href="artist.html">Luna Eclipse</a></div>
+              </div>
+            </div>
+            <span class="track-album"><a href="album.html">Midnight Dreams</a></span>
+            <span class="track-date">Jan 15, 2026</span>
+            <span class="track-duration">
+              <button class="track-like-btn liked">
+                <img src="assets/icons/heart-filled.svg" alt="Unlike" class="icon">
+              </button>
+              <span>3:48</span>
+            </span>
+          </div>
+          
+        </div>
+      </div>
+    </main>
+    
+    <!-- ========================================
+         PLAYER BAR
+         ======================================== -->
+    <footer class="player">
+      <!-- Left - Now Playing -->
+      <div class="player-left">
+        <a href="now-playing.html" class="player-cover-link" aria-label="Open now playing view"><img src="assets/images/covers/cover-07.svg" alt="Album cover" class="player-cover-img"></a>
+        <div class="player-track-info">
+          <div class="player-track-title">
+            <a href="album.html">Midnight Dreams</a>
+          </div>
+          <div class="player-track-artist">
+            <a href="artist.html">Luna Eclipse</a>
+          </div>
+        </div>
+        <button class="player-like-btn liked">
+          <img src="assets/icons/heart-filled.svg" alt="Unlike" class="icon">
+        </button>
+      </div>
+      
+      <!-- Center - Controls -->
+      <div class="player-center">
+        <div class="player-controls">
+          <button class="player-control-btn" aria-label="Toggle shuffle">
+            <img src="assets/icons/shuffle.svg" alt="Shuffle" class="icon">
+          </button>
+          <button class="player-control-btn" aria-label="Previous track">
+            <img src="assets/icons/prev.svg" alt="Previous" class="icon">
+          </button>
+          <a href="now-playing.html" class="player-play-btn" aria-label="Play">
+            <img src="assets/icons/play.svg" alt="Play" class="icon">
+          </a>
+          <button class="player-control-btn" aria-label="Next track">
+            <img src="assets/icons/next.svg" alt="Next" class="icon">
+          </button>
+          <button class="player-control-btn active" aria-label="Toggle repeat">
+            <img src="assets/icons/repeat.svg" alt="Repeat" class="icon">
+          </button>
+        </div>
+        <div class="player-progress">
+          <span class="player-time">1:23</span>
+          <div class="player-progress-bar">
+            <div class="player-progress-fill"></div>
+          </div>
+          <span class="player-time">3:45</span>
+        </div>
+      </div>
+      
+      <!-- Right - Volume & Extras -->
+      <div class="player-right">
+        <a href="now-playing.html" class="player-extra-btn" aria-label="View lyrics">
+          <img src="assets/icons/mic.svg" alt="Lyrics" class="icon">
+        </a>
+        <a href="queue.html" class="player-extra-btn" aria-label="View queue">
+          <img src="assets/icons/queue.svg" alt="Queue" class="icon">
+        </a>
+        <button class="player-extra-btn" aria-label="Connect to device">
+          <img src="assets/icons/devices.svg" alt="Devices" class="icon">
+        </button>
+        <div class="player-volume">
+          <button class="player-extra-btn" aria-label="Adjust volume">
+            <img src="assets/icons/volume.svg" alt="Volume" class="icon">
+          </button>
+          <div class="player-volume-slider">
+            <div class="player-volume-fill"></div>
+          </div>
+        </div>
+      </div>
+    </footer>
+    
+    <!-- MOBILE BOTTOM NAVIGATION -->
+    <nav class="mobile-nav" aria-label="Mobile navigation">
+      <div class="mobile-nav-inner">
+        <a href="index.html" class="mobile-nav-item" aria-label="Home">
+          <img src="assets/icons/home.svg" alt="" class="icon">
+          <span>Home</span>
+        </a>
+        <a href="search.html" class="mobile-nav-item" aria-label="Search">
+          <img src="assets/icons/search.svg" alt="" class="icon">
+          <span>Search</span>
+        </a>
+        <a href="library.html" class="mobile-nav-item" aria-label="Your Library">
+          <img src="assets/icons/library.svg" alt="" class="icon">
+          <span>Library</span>
+        </a>
+        <a href="liked.html" class="mobile-nav-item active" aria-label="Liked Songs">
+          <img src="assets/icons/heart-filled.svg" alt="" class="icon">
+          <span>Liked</span>
+        </a>
+      </div>
+    </nav>
+  </div>
+</body>
+</html>

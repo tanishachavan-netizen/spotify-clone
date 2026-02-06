@@ -1,0 +1,476 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Spoofy - Collection</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <div class="layout">
+    
+    <!-- ========================================
+         GLOBAL HEADER (Spotify-style)
+         ======================================== -->
+    <header class="global-header">
+      <div class="global-header-left">
+        <a href="index.html" class="global-logo">
+          <img src="assets/icons/music-note.svg" alt="Spoofy" style="width:32px;height:32px;filter:invert(48%) sepia(79%) saturate(531%) hue-rotate(93deg) brightness(95%) contrast(92%);">
+        </a>
+        <a href="index.html" class="global-home-btn" aria-label="Home">
+          <img src="assets/icons/home.svg" alt="" class="icon">
+        </a>
+      </div>
+      
+      <div class="global-search">
+        <img src="assets/icons/search.svg" alt="" class="global-search-icon">
+        <input type="text" class="global-search-input" placeholder="What do you want to play?">
+        <a href="search.html" class="global-search-browse">
+          <img src="assets/icons/library.svg" alt="Browse" class="icon">
+        </a>
+      </div>
+      
+      <div class="global-header-right">
+        <a href="404.html" class="global-header-link">Premium</a>
+        <a href="404.html" class="global-header-link">Support</a>
+        <a href="404.html" class="global-header-link">Download</a>
+        <span class="global-header-divider"></span>
+        <a href="404.html" class="global-header-btn global-header-btn-ghost">
+          <img src="assets/icons/download.svg" alt="" class="icon" style="width:16px;height:16px;margin-right:4px;">
+          Install App
+        </a>
+        <a href="signup.html" class="global-header-btn global-header-btn-ghost">Sign up</a>
+        <a href="login.html" class="global-header-btn global-header-btn-white">Log in</a>
+      </div>
+    </header>
+    
+    <!-- ========================================
+         SIDEBAR (Your Library)
+         ======================================== -->
+    <aside class="sidebar">
+      <div class="sidebar-library">
+        <div class="sidebar-library-header">
+          <a href="library.html" class="sidebar-library-title">
+            <img src="assets/icons/library.svg" alt="" class="icon">
+            <span>Your Library</span>
+          </a>
+          <a href="playlist.html" class="sidebar-library-add" aria-label="Create playlist">
+            <img src="assets/icons/plus.svg" alt="" class="icon">
+          </a>
+        </div>
+        
+        <div class="sidebar-cta">
+          <div class="sidebar-cta-title">Create your first playlist</div>
+          <div class="sidebar-cta-text">It's easy, we'll help you</div>
+          <a href="playlist.html" class="sidebar-cta-btn">Create playlist</a>
+        </div>
+        
+        <div class="sidebar-cta">
+          <div class="sidebar-cta-title">Let's find some podcasts to follow</div>
+          <div class="sidebar-cta-text">We'll keep you updated on new episodes</div>
+          <a href="search.html" class="sidebar-cta-btn">Browse podcasts</a>
+        </div>
+        
+        <div class="sidebar-bottom">
+          <div class="sidebar-bottom-links">
+            <a href="404.html" class="sidebar-bottom-link">Legal</a>
+            <a href="404.html" class="sidebar-bottom-link">Safety & Privacy Center</a>
+            <a href="404.html" class="sidebar-bottom-link">Privacy Policy</a>
+            <a href="404.html" class="sidebar-bottom-link">Cookies</a>
+            <a href="404.html" class="sidebar-bottom-link">About Ads</a>
+            <a href="404.html" class="sidebar-bottom-link">Accessibility</a>
+          </div>
+          <a href="settings.html" class="sidebar-language">
+            <img src="assets/icons/globe.svg" alt="" class="icon" onerror="this.style.display='none'">
+            English
+          </a>
+        </div>
+      </div>
+    </aside>
+    
+    <!-- ========================================
+         MAIN CONTENT
+         ======================================== -->
+    <main class="main-content">
+      <div class="content">
+        <!-- Collection Header -->
+        <div class="collection-header">
+          <h1 class="collection-title">Made For You</h1>
+          <p class="collection-subtitle">Playlists curated just for you, updated daily</p>
+        </div>
+        
+        <!-- Filter/Sort Pills (visual only) -->
+        <div class="collection-filters">
+          <span class="filter-pill active">All</span>
+          <span class="filter-pill">Playlists</span>
+          <span class="filter-pill">Albums</span>
+          <span class="filter-pill">Artists</span>
+          <div class="filter-sort">
+            <span class="text-muted">Sort by:</span>
+            <span class="sort-pill">Recently Added</span>
+          </div>
+        </div>
+        
+        <!-- Collection Grid -->
+        <div class="collection-grid">
+          <a href="playlist.html" class="card">
+            <div class="card-cover">
+              <img src="assets/images/covers/cover-01.svg" alt="Midnight Run" class="card-cover-img">
+              <span class="card-play-btn" aria-label="Play Midnight Run">
+                <img src="assets/icons/play.svg" alt="" class="icon">
+              </span>
+            </div>
+            <h3 class="card-title">Midnight Run</h3>
+            <p class="card-subtitle">Your daily mix of chill beats</p>
+          </a>
+          
+          <a href="playlist.html" class="card">
+            <div class="card-cover">
+              <img src="assets/images/covers/cover-02.svg" alt="Neon Nights" class="card-cover-img">
+              <span class="card-play-btn" aria-label="Play Neon Nights">
+                <img src="assets/icons/play.svg" alt="" class="icon">
+              </span>
+            </div>
+            <h3 class="card-title">Neon Nights</h3>
+            <p class="card-subtitle">Electronic vibes for late nights</p>
+          </a>
+          
+          <a href="playlist.html" class="card">
+            <div class="card-cover">
+              <img src="assets/images/covers/cover-03.svg" alt="Lo-Fi Glow" class="card-cover-img">
+              <span class="card-play-btn" aria-label="Play Lo-Fi Glow">
+                <img src="assets/icons/play.svg" alt="" class="icon">
+              </span>
+            </div>
+            <h3 class="card-title">Lo-Fi Glow</h3>
+            <p class="card-subtitle">Relaxing beats to study to</p>
+          </a>
+          
+          <a href="playlist.html" class="card">
+            <div class="card-cover">
+              <img src="assets/images/covers/cover-04.svg" alt="Sunset Vibes" class="card-cover-img">
+              <span class="card-play-btn" aria-label="Play Sunset Vibes">
+                <img src="assets/icons/play.svg" alt="" class="icon">
+              </span>
+            </div>
+            <h3 class="card-title">Sunset Vibes</h3>
+            <p class="card-subtitle">Golden hour soundtrack</p>
+          </a>
+          
+          <a href="album.html" class="card">
+            <div class="card-cover">
+              <img src="assets/images/covers/cover-05.svg" alt="Ocean Waves" class="card-cover-img">
+              <span class="card-play-btn" aria-label="Play Ocean Waves">
+                <img src="assets/icons/play.svg" alt="" class="icon">
+              </span>
+            </div>
+            <h3 class="card-title">Ocean Waves</h3>
+            <p class="card-subtitle">Coastal Sounds • Album</p>
+          </a>
+          
+          <a href="album.html" class="card">
+            <div class="card-cover">
+              <img src="assets/images/covers/cover-06.svg" alt="Cosmic Drift" class="card-cover-img">
+              <span class="card-play-btn" aria-label="Play Cosmic Drift">
+                <img src="assets/icons/play.svg" alt="" class="icon">
+              </span>
+            </div>
+            <h3 class="card-title">Cosmic Drift</h3>
+            <p class="card-subtitle">Stellar Echo • Album</p>
+          </a>
+          
+          <a href="playlist.html" class="card">
+            <div class="card-cover">
+              <img src="assets/images/covers/cover-07.svg" alt="Dream State" class="card-cover-img">
+              <span class="card-play-btn" aria-label="Play Dream State">
+                <img src="assets/icons/play.svg" alt="" class="icon">
+              </span>
+            </div>
+            <h3 class="card-title">Dream State</h3>
+            <p class="card-subtitle">Dreamy ambient sounds</p>
+          </a>
+          
+          <a href="playlist.html" class="card">
+            <div class="card-cover">
+              <img src="assets/images/covers/cover-08.svg" alt="Focus Flow" class="card-cover-img">
+              <span class="card-play-btn" aria-label="Play Focus Flow">
+                <img src="assets/icons/play.svg" alt="" class="icon">
+              </span>
+            </div>
+            <h3 class="card-title">Focus Flow</h3>
+            <p class="card-subtitle">Deep work concentration</p>
+          </a>
+          
+          <a href="album.html" class="card">
+            <div class="card-cover">
+              <img src="assets/images/covers/cover-09.svg" alt="Fire Beats" class="card-cover-img">
+              <span class="card-play-btn" aria-label="Play Fire Beats">
+                <img src="assets/icons/play.svg" alt="" class="icon">
+              </span>
+            </div>
+            <h3 class="card-title">Fire Beats</h3>
+            <p class="card-subtitle">Heat Wave • Album</p>
+          </a>
+          
+          <a href="playlist.html" class="card">
+            <div class="card-cover">
+              <img src="assets/images/covers/cover-10.svg" alt="Elevation" class="card-cover-img">
+              <span class="card-play-btn" aria-label="Play Elevation">
+                <img src="assets/icons/play.svg" alt="" class="icon">
+              </span>
+            </div>
+            <h3 class="card-title">Elevation</h3>
+            <p class="card-subtitle">Uplifting anthems</p>
+          </a>
+          
+          <a href="playlist.html" class="card">
+            <div class="card-cover">
+              <img src="assets/images/covers/cover-11.svg" alt="Party Mix" class="card-cover-img">
+              <span class="card-play-btn" aria-label="Play Party Mix">
+                <img src="assets/icons/play.svg" alt="" class="icon">
+              </span>
+            </div>
+            <h3 class="card-title">Party Mix</h3>
+            <p class="card-subtitle">Weekend starter pack</p>
+          </a>
+          
+          <a href="album.html" class="card">
+            <div class="card-cover">
+              <img src="assets/images/covers/cover-12.svg" alt="Night Drive" class="card-cover-img">
+              <span class="card-play-btn" aria-label="Play Night Drive">
+                <img src="assets/icons/play.svg" alt="" class="icon">
+              </span>
+            </div>
+            <h3 class="card-title">Night Drive</h3>
+            <p class="card-subtitle">Midnight Runners • Album</p>
+          </a>
+          
+          <a href="artist.html" class="card card-artist">
+            <div class="card-cover">
+              <img src="assets/images/covers/cover-13.svg" alt="Aurora" class="card-cover-img">
+              <span class="card-play-btn" aria-label="Play Aurora">
+                <img src="assets/icons/play.svg" alt="" class="icon">
+              </span>
+            </div>
+            <h3 class="card-title">Northern Lights</h3>
+            <p class="card-subtitle">Artist</p>
+          </a>
+          
+          <a href="playlist.html" class="card">
+            <div class="card-cover">
+              <img src="assets/images/covers/cover-14.svg" alt="Retro Wave" class="card-cover-img">
+              <span class="card-play-btn" aria-label="Play Retro Wave">
+                <img src="assets/icons/play.svg" alt="" class="icon">
+              </span>
+            </div>
+            <h3 class="card-title">Retro Wave</h3>
+            <p class="card-subtitle">80s synth classics</p>
+          </a>
+          
+          <a href="playlist.html" class="card">
+            <div class="card-cover">
+              <img src="assets/images/covers/cover-15.svg" alt="Dark Soul" class="card-cover-img">
+              <span class="card-play-btn" aria-label="Play Dark Soul">
+                <img src="assets/icons/play.svg" alt="" class="icon">
+              </span>
+            </div>
+            <h3 class="card-title">Dark Soul</h3>
+            <p class="card-subtitle">Moody and atmospheric</p>
+          </a>
+          
+          <a href="playlist.html" class="card">
+            <div class="card-cover">
+              <img src="assets/images/covers/cover-16.svg" alt="Fresh Start" class="card-cover-img">
+              <span class="card-play-btn" aria-label="Play Fresh Start">
+                <img src="assets/icons/play.svg" alt="" class="icon">
+              </span>
+            </div>
+            <h3 class="card-title">Fresh Start</h3>
+            <p class="card-subtitle">Morning motivation</p>
+          </a>
+          
+          <a href="album.html" class="card">
+            <div class="card-cover">
+              <img src="assets/images/covers/cover-17.svg" alt="Compass" class="card-cover-img">
+              <span class="card-play-btn" aria-label="Play Compass">
+                <img src="assets/icons/play.svg" alt="" class="icon">
+              </span>
+            </div>
+            <h3 class="card-title">Compass</h3>
+            <p class="card-subtitle">Journey Tunes • Album</p>
+          </a>
+          
+          <a href="playlist.html" class="card">
+            <div class="card-cover">
+              <img src="assets/images/covers/cover-18.svg" alt="Stargazer" class="card-cover-img">
+              <span class="card-play-btn" aria-label="Play Stargazer">
+                <img src="assets/icons/play.svg" alt="" class="icon">
+              </span>
+            </div>
+            <h3 class="card-title">Stargazer</h3>
+            <p class="card-subtitle">Space ambient sounds</p>
+          </a>
+          
+          <a href="playlist.html" class="card">
+            <div class="card-cover">
+              <img src="assets/images/covers/cover-19.svg" alt="Top Hits" class="card-cover-img">
+              <span class="card-play-btn" aria-label="Play Top Hits">
+                <img src="assets/icons/play.svg" alt="" class="icon">
+              </span>
+            </div>
+            <h3 class="card-title">Top Hits</h3>
+            <p class="card-subtitle">This week's chart toppers</p>
+          </a>
+          
+          <a href="album.html" class="card">
+            <div class="card-cover">
+              <img src="assets/images/covers/cover-20.svg" alt="Infinite" class="card-cover-img">
+              <span class="card-play-btn" aria-label="Play Infinite">
+                <img src="assets/icons/play.svg" alt="" class="icon">
+              </span>
+            </div>
+            <h3 class="card-title">Infinite</h3>
+            <p class="card-subtitle">Endless Loop • Album</p>
+          </a>
+          
+          <a href="playlist.html" class="card">
+            <div class="card-cover">
+              <img src="assets/images/covers/cover-21.svg" alt="Pulse" class="card-cover-img">
+              <span class="card-play-btn" aria-label="Play Pulse">
+                <img src="assets/icons/play.svg" alt="" class="icon">
+              </span>
+            </div>
+            <h3 class="card-title">Pulse</h3>
+            <p class="card-subtitle">High energy workout</p>
+          </a>
+          
+          <a href="playlist.html" class="card">
+            <div class="card-cover">
+              <img src="assets/images/covers/cover-22.svg" alt="Ambient" class="card-cover-img">
+              <span class="card-play-btn" aria-label="Play Ambient">
+                <img src="assets/icons/play.svg" alt="" class="icon">
+              </span>
+            </div>
+            <h3 class="card-title">Ambient</h3>
+            <p class="card-subtitle">Peaceful soundscapes</p>
+          </a>
+          
+          <a href="playlist.html" class="card">
+            <div class="card-cover">
+              <img src="assets/images/covers/cover-23.svg" alt="Workout" class="card-cover-img">
+              <span class="card-play-btn" aria-label="Play Workout">
+                <img src="assets/icons/play.svg" alt="" class="icon">
+              </span>
+            </div>
+            <h3 class="card-title">Workout</h3>
+            <p class="card-subtitle">Gym power playlist</p>
+          </a>
+          
+          <a href="album.html" class="card">
+            <div class="card-cover">
+              <img src="assets/images/covers/cover-24.svg" alt="Golden Age" class="card-cover-img">
+              <span class="card-play-btn" aria-label="Play Golden Age">
+                <img src="assets/icons/play.svg" alt="" class="icon">
+              </span>
+            </div>
+            <h3 class="card-title">Golden Age</h3>
+            <p class="card-subtitle">Classic Hits • Album</p>
+          </a>
+        </div>
+        
+      </div>
+    </main>
+    
+    <!-- ========================================
+         PLAYER BAR
+         ======================================== -->
+    <footer class="player">
+      <div class="player-left">
+        <a href="now-playing.html" class="player-cover-link">
+          <img src="assets/images/covers/cover-01.svg" alt="Midnight Run" class="player-cover-img">
+        </a>
+        <div class="player-track-info">
+          <div class="player-track-title">
+            <a href="now-playing.html">Midnight Run</a>
+          </div>
+          <div class="player-track-artist">
+            <a href="artist.html">Luna Eclipse</a>
+          </div>
+        </div>
+        <button class="player-like-btn liked" aria-label="Remove from Liked Songs">
+          <img src="assets/icons/heart-filled.svg" alt="" class="icon">
+        </button>
+      </div>
+      
+      <div class="player-center">
+        <div class="player-controls">
+          <button class="player-control-btn" aria-label="Shuffle">
+            <img src="assets/icons/shuffle.svg" alt="" class="icon">
+          </button>
+          <button class="player-control-btn" aria-label="Previous">
+            <img src="assets/icons/prev.svg" alt="" class="icon">
+          </button>
+          <a href="now-playing.html" class="player-play-btn" aria-label="Play">
+            <img src="assets/icons/play.svg" alt="" class="icon">
+          </a>
+          <button class="player-control-btn" aria-label="Next">
+            <img src="assets/icons/next.svg" alt="" class="icon">
+          </button>
+          <button class="player-control-btn active" aria-label="Repeat">
+            <img src="assets/icons/repeat.svg" alt="" class="icon">
+          </button>
+        </div>
+        <div class="player-progress">
+          <span class="player-time">1:23</span>
+          <div class="player-progress-bar">
+            <div class="player-progress-fill" style="width: 35%;"></div>
+          </div>
+          <span class="player-time">3:45</span>
+        </div>
+      </div>
+      
+      <div class="player-right">
+        <a href="now-playing.html" class="player-extra-btn" aria-label="Lyrics">
+          <img src="assets/icons/mic.svg" alt="" class="icon">
+        </a>
+        <a href="queue.html" class="player-extra-btn" aria-label="Queue">
+          <img src="assets/icons/queue.svg" alt="" class="icon">
+        </a>
+        <button class="player-extra-btn" aria-label="Connect to device">
+          <img src="assets/icons/devices.svg" alt="" class="icon">
+        </button>
+        <div class="player-volume">
+          <button class="player-extra-btn" aria-label="Volume">
+            <img src="assets/icons/volume.svg" alt="" class="icon">
+          </button>
+          <div class="player-volume-slider">
+            <div class="player-volume-fill"></div>
+          </div>
+        </div>
+      </div>
+    </footer>
+    
+    <!-- MOBILE BOTTOM NAVIGATION -->
+    <nav class="mobile-nav" aria-label="Mobile navigation">
+      <div class="mobile-nav-inner">
+        <a href="index.html" class="mobile-nav-item" aria-label="Home">
+          <img src="assets/icons/home.svg" alt="" class="icon">
+          <span>Home</span>
+        </a>
+        <a href="search.html" class="mobile-nav-item" aria-label="Search">
+          <img src="assets/icons/search.svg" alt="" class="icon">
+          <span>Search</span>
+        </a>
+        <a href="library.html" class="mobile-nav-item" aria-label="Your Library">
+          <img src="assets/icons/library.svg" alt="" class="icon">
+          <span>Library</span>
+        </a>
+        <a href="liked.html" class="mobile-nav-item" aria-label="Liked Songs">
+          <img src="assets/icons/heart.svg" alt="" class="icon">
+          <span>Liked</span>
+        </a>
+      </div>
+    </nav>
+  </div>
+</body>
+</html>

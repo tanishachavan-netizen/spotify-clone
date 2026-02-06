@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300">
+  <defs>
+    <linearGradient id="g17" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3a1c71"/>
+      <stop offset="50%" stop-color="#d76d77"/>
+      <stop offset="100%" stop-color="#ffaf7b"/>
+    </linearGradient>
+  </defs>
+  <rect width="300" height="300" fill="url(#g17)"/>
+  <circle cx="150" cy="120" r="60" fill="none" stroke="rgba(255,255,255,0.2)" stroke-width="3"/>
+  <circle cx="150" cy="120" r="40" fill="none" stroke="rgba(255,255,255,0.15)" stroke-width="3"/>
+  <line x1="150" y1="60" x2="150" y2="180" stroke="rgba(255,255,255,0.2)" stroke-width="2"/>
+  <line x1="90" y1="120" x2="210" y2="120" stroke="rgba(255,255,255,0.2)" stroke-width="2"/>
+  <text x="150" y="240" text-anchor="middle" fill="white" font-family="system-ui, sans-serif" font-size="18" font-weight="600">COMPASS</text>
+  <text x="150" y="265" text-anchor="middle" fill="rgba(255,255,255,0.7)" font-family="system-ui, sans-serif" font-size="12">Journey Tunes</text>
+</svg>

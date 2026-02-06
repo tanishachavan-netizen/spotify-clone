@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300">
+  <defs>
+    <linearGradient id="g20" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#834d9b"/>
+      <stop offset="100%" stop-color="#d04ed6"/>
+    </linearGradient>
+  </defs>
+  <rect width="300" height="300" fill="url(#g20)"/>
+  <rect x="60" y="80" width="180" height="100" rx="50" fill="rgba(255,255,255,0.12)"/>
+  <circle cx="110" cy="130" r="30" fill="rgba(255,255,255,0.2)"/>
+  <circle cx="190" cy="130" r="30" fill="rgba(255,255,255,0.2)"/>
+  <text x="150" y="240" text-anchor="middle" fill="white" font-family="system-ui, sans-serif" font-size="18" font-weight="600">INFINITE</text>
+  <text x="150" y="265" text-anchor="middle" fill="rgba(255,255,255,0.7)" font-family="system-ui, sans-serif" font-size="12">Endless Loop</text>
+</svg>

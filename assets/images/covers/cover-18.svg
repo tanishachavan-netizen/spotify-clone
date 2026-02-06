@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300">
+  <defs>
+    <linearGradient id="g18" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f0c29"/>
+      <stop offset="50%" stop-color="#302b63"/>
+      <stop offset="100%" stop-color="#24243e"/>
+    </linearGradient>
+  </defs>
+  <rect width="300" height="300" fill="url(#g18)"/>
+  <circle cx="80" cy="80" r="4" fill="rgba(255,255,255,0.6)"/>
+  <circle cx="220" cy="60" r="3" fill="rgba(255,255,255,0.5)"/>
+  <circle cx="180" cy="120" r="5" fill="rgba(255,255,255,0.7)"/>
+  <circle cx="120" cy="150" r="3" fill="rgba(255,255,255,0.4)"/>
+  <circle cx="250" cy="140" r="4" fill="rgba(255,255,255,0.5)"/>
+  <circle cx="60" cy="170" r="3" fill="rgba(255,255,255,0.6)"/>
+  <circle cx="200" cy="180" r="6" fill="rgba(255,255,255,0.8)"/>
+  <text x="150" y="240" text-anchor="middle" fill="white" font-family="system-ui, sans-serif" font-size="18" font-weight="600">STARGAZER</text>
+  <text x="150" y="265" text-anchor="middle" fill="rgba(255,255,255,0.7)" font-family="system-ui, sans-serif" font-size="12">Night Sky</text>
+</svg>

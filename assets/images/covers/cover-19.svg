@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300">
+  <defs>
+    <linearGradient id="g19" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ff416c"/>
+      <stop offset="100%" stop-color="#ff4b2b"/>
+    </linearGradient>
+  </defs>
+  <rect width="300" height="300" fill="url(#g19)"/>
+  <path d="M150,70 L165,115 L215,115 L175,145 L190,195 L150,165 L110,195 L125,145 L85,115 L135,115 Z" fill="rgba(255,255,255,0.25)"/>
+  <text x="150" y="250" text-anchor="middle" fill="white" font-family="system-ui, sans-serif" font-size="18" font-weight="600">TOP HITS</text>
+  <text x="150" y="275" text-anchor="middle" fill="rgba(255,255,255,0.7)" font-family="system-ui, sans-serif" font-size="12">Chart Toppers</text>
+</svg>

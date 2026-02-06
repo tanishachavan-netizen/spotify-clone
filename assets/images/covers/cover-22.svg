@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300">
+  <defs>
+    <linearGradient id="g22" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#536976"/>
+      <stop offset="100%" stop-color="#292e49"/>
+    </linearGradient>
+  </defs>
+  <rect width="300" height="300" fill="url(#g22)"/>
+  <path d="M50,200 Q100,100 150,180 Q200,260 250,150" fill="none" stroke="rgba(255,255,255,0.2)" stroke-width="4"/>
+  <path d="M50,180 Q110,80 170,160 Q230,240 280,130" fill="none" stroke="rgba(255,255,255,0.15)" stroke-width="3"/>
+  <circle cx="150" cy="100" r="25" fill="rgba(255,255,255,0.1)"/>
+  <text x="150" y="250" text-anchor="middle" fill="white" font-family="system-ui, sans-serif" font-size="18" font-weight="600">AMBIENT</text>
+  <text x="150" y="275" text-anchor="middle" fill="rgba(255,255,255,0.7)" font-family="system-ui, sans-serif" font-size="12">Soundscapes</text>
+</svg>

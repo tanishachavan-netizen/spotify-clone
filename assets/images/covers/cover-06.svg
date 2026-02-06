@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300">
+  <defs>
+    <linearGradient id="g6" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#6a11cb"/>
+      <stop offset="100%" stop-color="#2575fc"/>
+    </linearGradient>
+  </defs>
+  <rect width="300" height="300" fill="url(#g6)"/>
+  <circle cx="90" cy="100" r="40" fill="rgba(255,255,255,0.12)"/>
+  <circle cx="200" cy="80" r="25" fill="rgba(255,255,255,0.1)"/>
+  <circle cx="170" cy="160" r="55" fill="rgba(255,255,255,0.08)"/>
+  <text x="150" y="240" text-anchor="middle" fill="white" font-family="system-ui, sans-serif" font-size="18" font-weight="600">COSMIC DRIFT</text>
+  <text x="150" y="265" text-anchor="middle" fill="rgba(255,255,255,0.7)" font-family="system-ui, sans-serif" font-size="12">Stellar Echo</text>
+</svg>

@@ -1,0 +1,509 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Spoofy - Settings</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <div class="layout">
+    
+    <!-- ========================================
+         GLOBAL HEADER (Spotify-style)
+         ======================================== -->
+    <header class="global-header">
+      <div class="global-header-left">
+        <a href="index.html" class="global-logo">
+          <img src="assets/icons/music-note.svg" alt="Spoofy" style="width:32px;height:32px;filter:invert(48%) sepia(79%) saturate(531%) hue-rotate(93deg) brightness(95%) contrast(92%);">
+        </a>
+        <a href="index.html" class="global-home-btn" aria-label="Home">
+          <img src="assets/icons/home.svg" alt="" class="icon">
+        </a>
+      </div>
+      
+      <div class="global-search">
+        <img src="assets/icons/search.svg" alt="" class="global-search-icon">
+        <input type="text" class="global-search-input" placeholder="What do you want to play?">
+        <a href="search.html" class="global-search-browse">
+          <img src="assets/icons/library.svg" alt="Browse" class="icon">
+        </a>
+      </div>
+      
+      <div class="global-header-right">
+        <a href="404.html" class="global-header-link">Premium</a>
+        <a href="404.html" class="global-header-link">Support</a>
+        <a href="404.html" class="global-header-link">Download</a>
+        <span class="global-header-divider"></span>
+        <a href="404.html" class="global-header-btn global-header-btn-ghost">
+          <img src="assets/icons/download.svg" alt="" class="icon" style="width:16px;height:16px;margin-right:4px;">
+          Install App
+        </a>
+        <a href="signup.html" class="global-header-btn global-header-btn-ghost">Sign up</a>
+        <a href="login.html" class="global-header-btn global-header-btn-white">Log in</a>
+      </div>
+    </header>
+    
+    <!-- ========================================
+         SIDEBAR (Your Library)
+         ======================================== -->
+    <aside class="sidebar">
+      <div class="sidebar-library">
+        <div class="sidebar-library-header">
+          <a href="library.html" class="sidebar-library-title">
+            <img src="assets/icons/library.svg" alt="" class="icon">
+            <span>Your Library</span>
+          </a>
+          <a href="playlist.html" class="sidebar-library-add" aria-label="Create playlist">
+            <img src="assets/icons/plus.svg" alt="" class="icon">
+          </a>
+        </div>
+        
+        <div class="sidebar-cta">
+          <div class="sidebar-cta-title">Create your first playlist</div>
+          <div class="sidebar-cta-text">It's easy, we'll help you</div>
+          <a href="playlist.html" class="sidebar-cta-btn">Create playlist</a>
+        </div>
+        
+        <div class="sidebar-cta">
+          <div class="sidebar-cta-title">Let's find some podcasts to follow</div>
+          <div class="sidebar-cta-text">We'll keep you updated on new episodes</div>
+          <a href="search.html" class="sidebar-cta-btn">Browse podcasts</a>
+        </div>
+        
+        <div class="sidebar-bottom">
+          <div class="sidebar-bottom-links">
+            <a href="404.html" class="sidebar-bottom-link">Legal</a>
+            <a href="404.html" class="sidebar-bottom-link">Safety & Privacy Center</a>
+            <a href="404.html" class="sidebar-bottom-link">Privacy Policy</a>
+            <a href="404.html" class="sidebar-bottom-link">Cookies</a>
+            <a href="404.html" class="sidebar-bottom-link">About Ads</a>
+            <a href="404.html" class="sidebar-bottom-link">Accessibility</a>
+          </div>
+          <a href="settings.html" class="sidebar-language">
+            <img src="assets/icons/globe.svg" alt="" class="icon" onerror="this.style.display='none'">
+            English
+          </a>
+        </div>
+      </div>
+    </aside>
+    
+    <!-- ========================================
+         MAIN CONTENT
+         ======================================== -->
+    <main class="main-content">
+      <!-- Scrollable Content -->
+      <div class="content">
+        <h1 class="mb-xl">Settings</h1>
+        
+        <div class="settings-layout">
+          <!-- Settings Nav -->
+          <nav class="settings-nav">
+            <a href="#account" class="settings-nav-item active">Account</a>
+            <a href="#playback" class="settings-nav-item">Playback</a>
+            <a href="#privacy" class="settings-nav-item">Privacy</a>
+            <a href="#notifications" class="settings-nav-item">Notifications</a>
+            <a href="#social" class="settings-nav-item">Social</a>
+            <a href="#language" class="settings-nav-item">Language</a>
+          </nav>
+          
+          <!-- Settings Content -->
+          <div class="settings-content">
+            
+            <!-- Account Section -->
+            <section class="settings-section" id="account">
+              <h2 class="settings-section-title">Account</h2>
+              
+              <div class="settings-group">
+                <div class="settings-item">
+                  <div class="settings-item-info">
+                    <div class="settings-item-label">Email</div>
+                    <div class="settings-item-description">user@example.com</div>
+                  </div>
+                  <a href="404.html" class="btn btn-secondary">Edit</a>
+                </div>
+                
+                <div class="settings-item">
+                  <div class="settings-item-info">
+                    <div class="settings-item-label">Username</div>
+                    <div class="settings-item-description">user</div>
+                  </div>
+                  <a href="404.html" class="btn btn-secondary">Edit</a>
+                </div>
+                
+                <div class="settings-item">
+                  <div class="settings-item-info">
+                    <div class="settings-item-label">Password</div>
+                    <div class="settings-item-description">••••••••</div>
+                  </div>
+                  <a href="404.html" class="btn btn-secondary">Change password</a>
+                </div>
+                
+                <div class="settings-item">
+                  <div class="settings-item-info">
+                    <div class="settings-item-label">Your plan</div>
+                    <div class="settings-item-description">Spoofy Free</div>
+                  </div>
+                  <a href="404.html" class="btn btn-primary">Upgrade to Premium</a>
+                </div>
+              </div>
+            </section>
+            
+            <!-- Playback Section -->
+            <section class="settings-section" id="playback">
+              <h2 class="settings-section-title">Playback</h2>
+              
+              <div class="settings-group">
+                <div class="settings-item">
+                  <div class="settings-item-info">
+                    <div class="settings-item-label">Autoplay</div>
+                    <div class="settings-item-description">Enjoy nonstop music that flows from the end of your queue</div>
+                  </div>
+                  <label class="toggle">
+                    <input type="checkbox" checked>
+                    <span class="toggle-slider"></span>
+                  </label>
+                </div>
+                
+                <div class="settings-item">
+                  <div class="settings-item-info">
+                    <div class="settings-item-label">Crossfade</div>
+                    <div class="settings-item-description">Smooth transition between songs (5 seconds)</div>
+                  </div>
+                  <label class="toggle">
+                    <input type="checkbox">
+                    <span class="toggle-slider"></span>
+                  </label>
+                </div>
+                
+                <div class="settings-item">
+                  <div class="settings-item-info">
+                    <div class="settings-item-label">Gapless playback</div>
+                    <div class="settings-item-description">Remove silence between tracks for seamless listening</div>
+                  </div>
+                  <label class="toggle">
+                    <input type="checkbox" checked>
+                    <span class="toggle-slider"></span>
+                  </label>
+                </div>
+                
+                <div class="settings-item">
+                  <div class="settings-item-info">
+                    <div class="settings-item-label">Normalize volume</div>
+                    <div class="settings-item-description">Set the same volume level for all tracks</div>
+                  </div>
+                  <label class="toggle">
+                    <input type="checkbox" checked>
+                    <span class="toggle-slider"></span>
+                  </label>
+                </div>
+                
+                <div class="settings-item">
+                  <div class="settings-item-info">
+                    <div class="settings-item-label">Music quality</div>
+                    <div class="settings-item-description">Choose your preferred audio quality</div>
+                  </div>
+                  <select class="form-select">
+                    <option>Low</option>
+                    <option>Normal</option>
+                    <option selected>High</option>
+                    <option>Very High (Premium)</option>
+                  </select>
+                </div>
+              </div>
+            </section>
+            
+            <!-- Privacy Section -->
+            <section class="settings-section" id="privacy">
+              <h2 class="settings-section-title">Privacy</h2>
+              
+              <div class="settings-group">
+                <div class="settings-item">
+                  <div class="settings-item-info">
+                    <div class="settings-item-label">Private session</div>
+                    <div class="settings-item-description">Hide your listening activity from followers</div>
+                  </div>
+                  <label class="toggle">
+                    <input type="checkbox">
+                    <span class="toggle-slider"></span>
+                  </label>
+                </div>
+                
+                <div class="settings-item">
+                  <div class="settings-item-info">
+                    <div class="settings-item-label">Public profile</div>
+                    <div class="settings-item-description">Allow others to find and follow you</div>
+                  </div>
+                  <label class="toggle">
+                    <input type="checkbox" checked>
+                    <span class="toggle-slider"></span>
+                  </label>
+                </div>
+                
+                <div class="settings-item">
+                  <div class="settings-item-info">
+                    <div class="settings-item-label">Show recently played artists</div>
+                    <div class="settings-item-description">Display your recently played artists on your profile</div>
+                  </div>
+                  <label class="toggle">
+                    <input type="checkbox" checked>
+                    <span class="toggle-slider"></span>
+                  </label>
+                </div>
+              </div>
+            </section>
+            
+            <!-- Notifications Section -->
+            <section class="settings-section" id="notifications">
+              <h2 class="settings-section-title">Notifications</h2>
+              
+              <div class="settings-group">
+                <div class="settings-item">
+                  <div class="settings-item-info">
+                    <div class="settings-item-label">Email notifications</div>
+                    <div class="settings-item-description">Receive email about new music, features, and offers</div>
+                  </div>
+                  <label class="toggle">
+                    <input type="checkbox" checked>
+                    <span class="toggle-slider"></span>
+                  </label>
+                </div>
+                
+                <div class="settings-item">
+                  <div class="settings-item-info">
+                    <div class="settings-item-label">Push notifications</div>
+                    <div class="settings-item-description">Get notified about new releases from followed artists</div>
+                  </div>
+                  <label class="toggle">
+                    <input type="checkbox" checked>
+                    <span class="toggle-slider"></span>
+                  </label>
+                </div>
+                
+                <div class="settings-item">
+                  <div class="settings-item-info">
+                    <div class="settings-item-label">Playlist updates</div>
+                    <div class="settings-item-description">Get notified when playlists you follow are updated</div>
+                  </div>
+                  <label class="toggle">
+                    <input type="checkbox">
+                    <span class="toggle-slider"></span>
+                  </label>
+                </div>
+                
+                <div class="settings-item">
+                  <div class="settings-item-info">
+                    <div class="settings-item-label">Concert notifications</div>
+                    <div class="settings-item-description">Get notified about concerts near you</div>
+                  </div>
+                  <label class="toggle">
+                    <input type="checkbox" checked>
+                    <span class="toggle-slider"></span>
+                  </label>
+                </div>
+              </div>
+            </section>
+            
+            <!-- Social Section -->
+            <section class="settings-section" id="social">
+              <h2 class="settings-section-title">Social</h2>
+              
+              <div class="settings-group">
+                <div class="settings-item">
+                  <div class="settings-item-info">
+                    <div class="settings-item-label">Share listening activity</div>
+                    <div class="settings-item-description">Let friends see what you're listening to</div>
+                  </div>
+                  <label class="toggle">
+                    <input type="checkbox" checked>
+                    <span class="toggle-slider"></span>
+                  </label>
+                </div>
+                
+                <div class="settings-item">
+                  <div class="settings-item-info">
+                    <div class="settings-item-label">Show my top artists</div>
+                    <div class="settings-item-description">Display your top artists on your profile</div>
+                  </div>
+                  <label class="toggle">
+                    <input type="checkbox" checked>
+                    <span class="toggle-slider"></span>
+                  </label>
+                </div>
+                
+                <div class="settings-item">
+                  <div class="settings-item-info">
+                    <div class="settings-item-label">Connected accounts</div>
+                    <div class="settings-item-description">Facebook, Instagram, and other connected services</div>
+                  </div>
+                  <a href="404.html" class="btn btn-secondary">Manage</a>
+                </div>
+              </div>
+            </section>
+            
+            <!-- Language Section -->
+            <section class="settings-section" id="language">
+              <h2 class="settings-section-title">Language and Region</h2>
+              
+              <div class="settings-group">
+                <div class="settings-item">
+                  <div class="settings-item-info">
+                    <div class="settings-item-label">Language</div>
+                    <div class="settings-item-description">Choose your preferred display language</div>
+                  </div>
+                  <select class="form-select">
+                    <option selected>English (US)</option>
+                    <option>English (UK)</option>
+                    <option>Español</option>
+                    <option>Français</option>
+                    <option>Deutsch</option>
+                    <option>Italiano</option>
+                    <option>Português</option>
+                    <option>日本語</option>
+                    <option>한국어</option>
+                    <option>中文</option>
+                  </select>
+                </div>
+                
+                <div class="settings-item">
+                  <div class="settings-item-info">
+                    <div class="settings-item-label">Country</div>
+                    <div class="settings-item-description">Your region affects content availability</div>
+                  </div>
+                  <select class="form-select">
+                    <option selected>United States</option>
+                    <option>United Kingdom</option>
+                    <option>Canada</option>
+                    <option>Australia</option>
+                    <option>Germany</option>
+                    <option>France</option>
+                    <option>Japan</option>
+                    <option>Brazil</option>
+                  </select>
+                </div>
+              </div>
+            </section>
+            
+            <!-- Danger Zone -->
+            <section class="settings-section">
+              <h2 class="settings-section-title" style="color: #ff6b6b;">Danger Zone</h2>
+              
+              <div class="settings-group">
+                <div class="settings-item">
+                  <div class="settings-item-info">
+                    <div class="settings-item-label">Log out everywhere</div>
+                    <div class="settings-item-description">Sign out of all devices except this one</div>
+                  </div>
+                  <a href="404.html" class="btn btn-secondary">Sign out everywhere</a>
+                </div>
+                
+                <div class="settings-item">
+                  <div class="settings-item-info">
+                    <div class="settings-item-label">Delete account</div>
+                    <div class="settings-item-description">Permanently delete your Spoofy account and all data</div>
+                  </div>
+                  <a href="404.html" class="btn btn-danger">Delete account</a>
+                </div>
+              </div>
+            </section>
+            
+          </div>
+        </div>
+        
+      </div>
+    </main>
+    
+    <!-- ========================================
+         PLAYER BAR
+         ======================================== -->
+    <footer class="player">
+      <!-- Left - Now Playing -->
+      <div class="player-left">
+        <a href="now-playing.html" class="player-cover-link" aria-label="Open now playing view"><img src="assets/images/covers/cover-07.svg" alt="Album cover" class="player-cover-img"></a>
+        <div class="player-track-info">
+          <div class="player-track-title">
+            <a href="album.html">Starlight Symphony</a>
+          </div>
+          <div class="player-track-artist">
+            <a href="artist.html">Aurora Beats</a>
+          </div>
+        </div>
+        <button class="player-like-btn liked">
+          <img src="assets/icons/heart-filled.svg" alt="Unlike" class="icon">
+        </button>
+      </div>
+      
+      <!-- Center - Controls -->
+      <div class="player-center">
+        <div class="player-controls">
+          <button class="player-control-btn" aria-label="Shuffle">
+            <img src="assets/icons/shuffle.svg" alt="Shuffle" class="icon">
+          </button>
+          <button class="player-control-btn" aria-label="Previous">
+            <img src="assets/icons/prev.svg" alt="Previous" class="icon">
+          </button>
+          <a href="now-playing.html" class="player-play-btn" aria-label="Play">
+            <img src="assets/icons/play.svg" alt="Play" class="icon">
+          </a>
+          <button class="player-control-btn" aria-label="Next">
+            <img src="assets/icons/next.svg" alt="Next" class="icon">
+          </button>
+          <button class="player-control-btn active" aria-label="Repeat">
+            <img src="assets/icons/repeat.svg" alt="Repeat" class="icon">
+          </button>
+        </div>
+        <div class="player-progress">
+          <span class="player-time">2:18</span>
+          <div class="player-progress-bar">
+            <div class="player-progress-fill" style="width: 55%;"></div>
+          </div>
+          <span class="player-time">4:12</span>
+        </div>
+      </div>
+      
+      <!-- Right - Volume & Extras -->
+      <div class="player-right">
+        <a href="now-playing.html" class="player-extra-btn" aria-label="Lyrics">
+          <img src="assets/icons/mic.svg" alt="Lyrics" class="icon">
+        </a>
+        <a href="queue.html" class="player-extra-btn" aria-label="Queue">
+          <img src="assets/icons/queue.svg" alt="Queue" class="icon">
+        </a>
+        <button class="player-extra-btn" aria-label="Devices">
+          <img src="assets/icons/devices.svg" alt="Devices" class="icon">
+        </button>
+        <div class="player-volume">
+          <button class="player-extra-btn" aria-label="Volume">
+            <img src="assets/icons/volume.svg" alt="Volume" class="icon">
+          </button>
+          <div class="player-volume-slider">
+            <div class="player-volume-fill"></div>
+          </div>
+        </div>
+      </div>
+    </footer>
+    
+    <!-- MOBILE BOTTOM NAVIGATION -->
+    <nav class="mobile-nav" aria-label="Mobile navigation">
+      <div class="mobile-nav-inner">
+        <a href="index.html" class="mobile-nav-item" aria-label="Home">
+          <img src="assets/icons/home.svg" alt="" class="icon">
+          <span>Home</span>
+        </a>
+        <a href="search.html" class="mobile-nav-item" aria-label="Search">
+          <img src="assets/icons/search.svg" alt="" class="icon">
+          <span>Search</span>
+        </a>
+        <a href="library.html" class="mobile-nav-item" aria-label="Your Library">
+          <img src="assets/icons/library.svg" alt="" class="icon">
+          <span>Library</span>
+        </a>
+        <a href="liked.html" class="mobile-nav-item" aria-label="Liked Songs">
+          <img src="assets/icons/heart.svg" alt="" class="icon">
+          <span>Liked</span>
+        </a>
+      </div>
+    </nav>
+  </div>
+</body>
+</html>
